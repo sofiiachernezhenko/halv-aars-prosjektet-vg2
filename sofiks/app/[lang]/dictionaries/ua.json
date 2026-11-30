@@ -1,6 +1,5 @@
 {
   "dashboard": {
-    "greeting": "Привіт!",
     "title": "Чи готовий ти дізнатися щось нове?",
     "subtitle": "Продовжи з того місця, де зупинився.",
     "courses": "Твої предмети",
@@ -11,5 +10,26 @@
     "hardwareDescription": "З чого складаються компьютери, мережі та обладнання",
     "assignments": "Завдання",
     "assignmentsDescription": "Практикуй те, що вивчив, та розвивай свої навички"
+  },
+
+  "programming": {
+    "ptitle": "Програмування",
+    "psubtitle": "Вивчай основи програмування та просунуті концепції.",
+    "HTML": "Вступ до HTML",
+    "CSS": "Вступ до CSS",
+    "pcontinue": "Продовжити навчання",
+    "plesson": ["HTML", "CSS", "JavaScript", "Python"],
+    "plessonDescription": [
+      "Створи свій перший статичний вебсайт",
+      "Зроби свій вебсайт яскравим",
+      "Зроби свій вебсайт інтерактивним",
+      "Вивчай програмування на Python"
+    ],
+    "plessonLink": [
+      "/programming/html",
+      "/programming/css",
+      "/programming/javascript",
+      "/programming/python"
+    ]
   }
 }

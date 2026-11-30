@@ -11,12 +11,12 @@ function Footer() {
         <div className="flex flex-col gap-4 w-1/2">
           <p className="mb-2 text-xl font-semibold">LOGO</p>
           <div className="flex gap-4">
-            <Link href="https://www.facebook.com">
+            <Link href="https://github.com/sofiiachernezhenko">
               <Button className="text-light-text" variant="link">
                 GitHub
               </Button>
             </Link>
-            <Link href="https://www.instagram.com">
+            <Link href="https://www.linkedin.com/in/sofiia-chernezhenko-35738836b">
               <Button className="text-light-text" variant="link">
                 LinkedIn
               </Button>

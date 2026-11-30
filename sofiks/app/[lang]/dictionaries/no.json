@@ -1,6 +1,5 @@
 {
   "dashboard": {
-    "greeting": "Hei!",
     "title": "Klar for å lære noe nytt?",
     "subtitle": "Fortsett der du slapp.",
     "courses": "Dine fag",
@@ -11,5 +10,26 @@
     "hardwareDescription": "PC, nettverk og utstyr",
     "assignments": "Oppgaver",
     "assignmentsDescription": "Øv på det du har lært, og utvikle ferdighetene dine"
+  },
+
+  "programming": {
+    "ptitle": "Programmering",
+    "psubtitle": "Lær programmerings grunnleggende og avanserte konsepter.",
+    "HTML": "Introduksjon til HTML",
+    "CSS": "Introduksjon til CSS",
+    "pcontinue": "Fortsett læringen",
+    "plesson": ["HTML", "CSS", "JavaScript", "Python"],
+    "plessonDescription": [
+      "Lag din første statiske nettside",
+      "Gjør nettsiden din fargerik",
+      "Gjør nettsiden din interaktiv",
+      "Lær om programmering med Python"
+    ],
+    "plessonLink": [
+      "/programming/html",
+      "/programming/css",
+      "/programming/javascript",
+      "/programming/python"
+    ]
   }
 }

@@ -1,6 +1,5 @@
 {
   "dashboard": {
-    "greeting": "Hello!",
     "title": "Ready to learn something new?",
     "subtitle": "Pick up where you left off.",
     "courses": "Your subjects",
@@ -11,5 +10,24 @@
     "hardwareDescription": "PC, networks and equipment",
     "assignments": "Assignments",
     "assignmentsDescription": "Practice what you have learned and develop your skills"
+  },
+
+  "programming": {
+    "ptitle": "Programming",
+    "psubtitle": "Learn programming fundamentals and advanced concepts.",
+    "pcontinue": "Continue learning",
+    "plesson": ["HTML", "CSS", "JavaScript", "Python"],
+    "plessonDescription": [
+      "Make your first static website",
+      "Make your website look colorful",
+      "Make your website interactive",
+      "Learn about programming with Python"
+    ],
+    "plessonLink": [
+      "/programming/html",
+      "/programming/css",
+      "/programming/javascript",
+      "/programming/python"
+    ]
   }
 }

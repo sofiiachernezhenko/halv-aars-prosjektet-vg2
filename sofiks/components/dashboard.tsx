@@ -1,5 +1,8 @@
+import Link from "next/dist/client/link";
+
 type DashboardProps = {
-  dict: {
+  lang: string;
+  prop: {
     dashboard: {
       title: string;
       subtitle: string;
@@ -15,21 +18,27 @@ type DashboardProps = {
   };
 };
 
-export function Dashboard({ dict }: DashboardProps) {
-  const t = dict.dashboard;
+export function Dashboard({ lang, prop }: DashboardProps) {
+  const t = prop.dashboard;
 
   const subjects = [
     {
       title: t.programming,
+      img: "/lucide-bug-play.svg",
       description: "HTML, CSS, JavaScript, Python, Git",
+      continue: `/${lang}/programming`,
     },
     {
       title: t.design,
+      img: "/lucide-brush.svg",
       description: "UI/UX, WCAG",
+      continue: `/${lang}/design`,
     },
     {
       title: t.hardware,
+      img: "/lucide-cpu.svg",
       description: t.hardwareDescription,
+      continue: `/${lang}/hardware`,
     },
   ];
 
@@ -52,7 +61,11 @@ export function Dashboard({ dict }: DashboardProps) {
                 className="rounded-2xl border border-[#E8DDF8] bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md"
               >
                 <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-[#EEE4FF] text-xl text-[#411981]">
-                  ✦
+                  <img
+                    src={subject.img}
+                    alt={subject.title}
+                    className="h-1/2 w-1/2 object-contain"
+                  />
                 </div>
 
                 <h3 className="mb-2 text-lg font-semibold">{subject.title}</h3>
@@ -61,9 +74,11 @@ export function Dashboard({ dict }: DashboardProps) {
                   {subject.description}
                 </p>
 
-                <button className="rounded-lg bg-[#411981] px-4 py-2 text-sm font-medium text-white transition hover:bg-[#311F4F]">
-                  {t.continue}
-                </button>
+                <Link href={subject.continue}>
+                  <button className="rounded-lg bg-[#411981] px-4 py-2 text-sm font-medium text-white transition hover:bg-[#311F4F]">
+                    {t.continue}
+                  </button>
+                </Link>
               </article>
             ))}
           </div>

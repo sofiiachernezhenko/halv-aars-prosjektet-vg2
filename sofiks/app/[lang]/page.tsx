@@ -9,7 +9,7 @@ export default async function HomePage(props: PageProps<"/[lang]">) {
     notFound();
   }
 
-  const dict = await getDictionary(lang);
+  const prop = await getDictionary(lang);
 
-  return <Dashboard dict={dict} />;
+  return <Dashboard lang={lang} prop={prop} />;
 }

@@ -8,6 +8,7 @@
     "design": "Дизайн",
     "hardware": "Комп'ютери та мережі",
     "hardwareDescription": "З чого складаються компьютери, мережі та обладнання",
+    "designDescription": "Кольорова теорія, UI/UX, WCAG, Фото",
     "assignments": "Завдання",
     "assignmentsDescription": "Практикуй те, що вивчив, та розвивай свої навички"
   },
@@ -18,18 +19,36 @@
     "HTML": "Вступ до HTML",
     "CSS": "Вступ до CSS",
     "pcontinue": "Продовжити навчання",
-    "plesson": ["HTML", "CSS", "JavaScript", "Python"],
+    "plesson": ["HTML", "CSS", "JavaScript", "Git"],
     "plessonDescription": [
       "Створи свій перший статичний вебсайт",
       "Зроби свій вебсайт яскравим",
       "Зроби свій вебсайт інтерактивним",
-      "Вивчай програмування на Python"
+      "Дізнайся про Git та контроль версій"
     ],
     "plessonLink": [
       "/programming/html",
       "/programming/css",
       "/programming/javascript",
-      "/programming/python"
+      "/programming/git"
+    ]
+  },
+  "design": {
+    "dtitle": "Медіапродукція",
+    "dsubtitle": "Вивчай дизайн та медіапродукцію",
+    "dcontinue": "Продовжити навчання",
+    "dlesson": ["Кольорова теорія", "UI/UX", "WCAG", "Фото"],
+    "dlessonDescription": [
+      "Кольорова теорія та її правильне використання",
+      "Користувацький досвід та дизайн інтерфейсу",
+      "Доступність у веб-дизайні",
+      "Як фотографувати та налаштувати освітлення"
+    ],
+    "dlessonLink": [
+      "/design/fargeteori",
+      "/design/ui-ux",
+      "/design/wcag",
+      "/design/fotografi"
     ]
   }
 }

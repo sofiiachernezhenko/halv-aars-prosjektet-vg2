@@ -12,6 +12,7 @@ type DashboardProps = {
       design: string;
       hardware: string;
       hardwareDescription: string;
+      designDescription: string;
       assignments: string;
       assignmentsDescription: string;
     };
@@ -25,13 +26,13 @@ export function Dashboard({ lang, prop }: DashboardProps) {
     {
       title: t.programming,
       img: "/lucide-bug-play.svg",
-      description: "HTML, CSS, JavaScript, Python, Git",
+      description: "HTML, CSS, JavaScript, Git",
       continue: `/${lang}/programming`,
     },
     {
       title: t.design,
       img: "/lucide-brush.svg",
-      description: "UI/UX, WCAG",
+      description: t.designDescription,
       continue: `/${lang}/design`,
     },
     {

@@ -1,3 +1,5 @@
+import Link from "next/dist/client/link";
+
 type ProgrammingPageProps = {
   lang: string;
   prop: {
@@ -23,10 +25,23 @@ export function ProgrammingPage({ lang, prop }: ProgrammingPageProps) {
         {t.plesson.map((lesson, index) => (
           <article
             key={index}
-            className="rounded-2xl border border-[#E8DDF8] bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md"
+            className="rounded-2xl border border-[#E8DDF8] bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md flex justify-between items-center"
           >
-            <h2 className="text-xl font-semibold mb-4">{lesson}</h2>
-            <p className="text-gray-600">{t.plessonDescription[index]}</p>
+            <div className="mb-4 flex flex-col gap-1">
+              <h2 className="text-xl font-semibold mb-4">{lesson}</h2>
+              <p className="text-gray-600">{t.plessonDescription[index]}</p>
+            </div>
+            <div className="flex justify-end">
+              <Link href={t.plessonLink[index]}>
+                <button className="rounded-lg bg-[#411981] px-5 py-3 text-sm font-medium text-white transition hover:bg-[#311F4F]">
+                  <img
+                    src="/lucide-play.svg"
+                    alt="Continue"
+                    className="h-5 w-5 brightness-0 invert"
+                  />
+                </button>
+              </Link>
+            </div>
           </article>
         ))}
       </div>

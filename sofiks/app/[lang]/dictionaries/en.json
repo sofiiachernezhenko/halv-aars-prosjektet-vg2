@@ -8,6 +8,7 @@
     "design": "Design",
     "hardware": "Hardware and networks",
     "hardwareDescription": "PC, networks and equipment",
+    "designDescription": "Color theory, UI/UX, WCAG, Photography",
     "assignments": "Assignments",
     "assignmentsDescription": "Practice what you have learned and develop your skills"
   },
@@ -16,18 +17,36 @@
     "ptitle": "Programming",
     "psubtitle": "Learn programming fundamentals and advanced concepts.",
     "pcontinue": "Continue learning",
-    "plesson": ["HTML", "CSS", "JavaScript", "Python"],
+    "plesson": ["HTML", "CSS", "JavaScript", "Git"],
     "plessonDescription": [
       "Make your first static website",
       "Make your website look colorful",
       "Make your website interactive",
-      "Learn about programming with Python"
+      "Learn about Git and version control"
     ],
     "plessonLink": [
       "/programming/html",
       "/programming/css",
       "/programming/javascript",
-      "/programming/python"
+      "/programming/git"
+    ]
+  },
+  "design": {
+    "dtitle": "Media Production",
+    "dsubtitle": "Learn about design and media production",
+    "dcontinue": "Continue learning",
+    "dlesson": ["Color Theory", "UI/UX", "WCAG", "Photography"],
+    "dlessonDescription": [
+      "Color theory and color usage",
+      "User experience and interface design",
+      "Accessibility",
+      "Photography and lighting"
+    ],
+    "dlessonLink": [
+      "/design/color-theory",
+      "/design/ui-ux",
+      "/design/wcag",
+      "/design/photography"
     ]
   }
 }

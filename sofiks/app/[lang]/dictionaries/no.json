@@ -8,6 +8,7 @@
     "design": "Medieproduksjon",
     "hardware": "Maskinvare og nettverk",
     "hardwareDescription": "PC, nettverk og utstyr",
+    "designDescription": "Fargeteori, UI/UX, WCAG, Fotografi",
     "assignments": "Oppgaver",
     "assignmentsDescription": "Øv på det du har lært, og utvikle ferdighetene dine"
   },
@@ -18,18 +19,36 @@
     "HTML": "Introduksjon til HTML",
     "CSS": "Introduksjon til CSS",
     "pcontinue": "Fortsett læringen",
-    "plesson": ["HTML", "CSS", "JavaScript", "Python"],
+    "plesson": ["HTML", "CSS", "JavaScript", "Git"],
     "plessonDescription": [
       "Lag din første statiske nettside",
       "Gjør nettsiden din fargerik",
       "Gjør nettsiden din interaktiv",
-      "Lær om programmering med Python"
+      "Lær om Git og versjonskontroll"
     ],
     "plessonLink": [
       "/programming/html",
       "/programming/css",
       "/programming/javascript",
-      "/programming/python"
+      "/programming/git"
+    ]
+  },
+  "design": {
+    "dtitle": "Medieproduksjon",
+    "dsubtitle": "Lær om design og medieproduksjon",
+    "dcontinue": "Fortsett læringen",
+    "dlesson": ["Fargeteori", "UI/UX", "WCAG", "Fotografi"],
+    "dlessonDescription": [
+      "Fargeteori og fargebruk",
+      "Brukeropplevelse og grensesnittdesign",
+      "Tilgjengelighet",
+      "Fotografi og belysning"
+    ],
+    "dlessonLink": [
+      "/design/fargeteori",
+      "/design/ui-ux",
+      "/design/wcag",
+      "/design/fotografi"
     ]
   }
 }

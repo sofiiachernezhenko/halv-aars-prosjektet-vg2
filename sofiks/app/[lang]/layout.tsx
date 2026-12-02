@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import "flag-icons/css/flag-icons.min.css";
 import { cn } from "@/lib/utils";
 import Link from "next/link";
 import Footer from "@/components/Footer";
@@ -8,10 +10,25 @@ import { locales, type Locale } from "./dictionary";
 import { lang } from "next/root-params";
 import { buttonVariants } from "@/components/ui/button";
 
-const localeLabels: Record<Locale, string> = {
-  no: "Norsk",
-  en: "English",
-  ua: "Українська",
+const localeLabels: Record<Locale, ReactNode> = {
+  no: (
+    <span className="inline-flex items-center gap-2">
+      <span className="fi fi-no" aria-hidden="true" />
+      Norwegian
+    </span>
+  ),
+  en: (
+    <span className="inline-flex items-center gap-2">
+      <span className="fi fi-gb" aria-hidden="true" />
+      English
+    </span>
+  ),
+  ua: (
+    <span className="inline-flex items-center gap-2">
+      <span className="fi fi-ua" aria-hidden="true" />
+      Українська
+    </span>
+  ),
 };
 
 export function generateStaticParams() {
@@ -48,15 +65,23 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
       )}
     >
       <body>
-        <nav aria-label="Language" className="flex justify-end gap-4 p-4">
+        <nav
+          aria-label="Logo and language"
+          className="flex place-items-center justify-between p-4"
+        >
+          <div className="pr-3 text-5xl font-bold text-[#F8F5FF]">SoFix</div>
           <details className="relative">
             <summary
               className={cn(
-                buttonVariants({ variant: "default" }),
+                buttonVariants({ variant: null }),
                 "list-none [&::-webkit-details-marker]:hidden",
               )}
             >
-              Options
+              <img
+                src="/lucide-settings.svg"
+                alt="Options"
+                className="brightness-0 invert"
+              />
             </summary>
             <div className="absolute right-0 z-50 mt-2 min-w-48 rounded-2xl bg-popover p-1 text-popover-foreground shadow-2xl ring-1 ring-foreground/5">
               <p className="px-3 py-2.5 text-xs text-muted-foreground">

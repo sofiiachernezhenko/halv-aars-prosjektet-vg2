@@ -69,7 +69,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
           aria-label="Logo and language"
           className="flex place-items-center justify-between p-4"
         >
-          <div className="pr-3 text-5xl font-bold text-[#F8F5FF]">SoFix</div>
+          <div className="pr-3 text-5xl font-bold text-[#F8F5FF]">SoFiks</div>
           <details className="relative">
             <summary
               className={cn(

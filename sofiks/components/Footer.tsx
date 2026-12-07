@@ -9,7 +9,7 @@ function Footer() {
     <footer className="flex flex-col w-full bg-[#411981]  text-white md:p-8">
       <div className="flex">
         <div className="flex flex-col gap-4 w-1/2">
-          <p className="pr-3 text-5xl font-bold text-[#F8F5FF]">SoFix</p>
+          <p className="pr-3 text-5xl font-bold text-[#F8F5FF]">SoFiks</p>
           <div className="flex gap-4">
             <Link href="https://github.com/sofiiachernezhenko">
               <Button className="text-light-text" variant="link">
